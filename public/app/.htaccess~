@@ -1,0 +1,8 @@
+SetEnv prjid "1"
+SetEnv db_server_ip "127.0.0.1"
+SetEnv db_name "lndb"
+SetEnv db_user "ln_admin"
+SetEnv db_pass ""
+SetEnv login_failed "false"
+
+SetEnv plate_limit "10"

@@ -1,0 +1,7 @@
+SetEnv prjid "1"
+SetEnv db_server_ip "127.0.0.1"
+SetEnv db_server_name ""
+SetEnv db_server_user ""
+SetEnv db_server_pass ""
+
+SetEnv plate_limit "10"
